@@ -14,7 +14,7 @@ In Survival Mode you can only change state for this blocks:
 - Iron bars
 
 Also you can't change "waterlogged" state, as my boss told me to remove this feature.
-Maybe I'll add some config in later version, stay tuned.
+Maybe I'll add some config in later versions, stay tuned.
 
 To select State that you want to change, crouch and press "use" key [SHIFT + Right Click]
 
