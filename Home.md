@@ -11,6 +11,7 @@ In Survival Mode you can change state only of this blocks:
 - Walls        (any type)
 - Glass panels (any type)
 - Iron bars
+
 Also you can't change "waterlogged" state, as my boss told me to remove this feature.
 Maybe I'll add some config in later version, stay tuned.
 
