@@ -6,7 +6,7 @@ Usually in Survival Mode you can't use Debug Stick, but with this mod installed 
 To obtain Debug Stick you need to craft it with 1x Stick and 1x Chorus Fruit:
 ![image](https://user-images.githubusercontent.com/74768376/176159641-d100db1c-fc94-4ca9-86f6-c07acbd0ae9e.png)
 # How to use Debug Stick?
-In Survival Mode you can change state only of this blocks:
+In Survival Mode you can only change state for this blocks:
 - Stairs       (any type)
 - Fences       (any type)
 - Walls        (any type)
