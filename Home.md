@@ -40,3 +40,39 @@ Let's go through all parameters you can customize:
 > A list of Tags that are allowed/forbidden to be modified. For example, you want your player to only be able to modify stairs - just put { "id": "stairs" } in the allowed tags! You also can specify exact properties that you want for specified tag: { "id":"stairs", "properties":[ "waterlogged" ] }. But this rules can be overwritten by settings of specified blocks.
 * **Blocks**
 > A list of Blocks that are allowed/forbidden to be modified. You can put here exact blocks you want your players to be (or not to be) able to modify. Works almost same as Tags, but the setting of specified blocks are more important than settings of Tags.
+
+EXAMPLE CONFIG JSON:
+{
+  "allowed": {
+    "blocks": [
+                // Lets the player ability to fully modify iron bars
+		{"id": "iron_bars"},
+                // Lets the player ability to modify properties of bamboo ("leaves" and "age", but not "stage")
+		{"id": "bamboo", "properties": ["leaves", "age"]}  
+	],
+    "properties": [],
+    "tags": [   // Every block in the specified tags can be modified (oak stairs, brick walls, etc...)
+		{"id":"stairs"}, 
+		{"id":"walls"}, 
+                // You can specify the source id of block/tags, if it is not from vanilla minecraft. Just type "<mod id>:<block/tag id>"
+		{"id":"c:glass_panes"},
+		{"id":"fences"}
+	]
+  },
+  "forbidden": {
+    "blocks": [],
+                // By adding "waterlogged" property to forbidden, we **Forbid** debug stick to change this property for every block,
+                // unless explicitly saying for some blocks or tags to do that.
+    "properties": ["waterlogged"],
+    "tags": []
+  },
+  "messages": {
+                // First "%s" stands for Property Name. Second "%s" stands for its value at the given moment
+    "select": "Property «%s» was selected (%s).",
+    "change": "Property «%s» was modified (%s).",
+    "nomodify": "This block is not modifiable."
+  },
+                // If the block is not specified in the config, Whitelist decides if we should be able to modify it or not
+                // If whitelist is True, we won't be able to modify blocks that are not specified in the config
+  "whitelist": true
+}
