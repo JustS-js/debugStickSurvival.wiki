@@ -42,24 +42,16 @@ Let's go through all parameters you can customize:
 
 ***
 `
+
 EXAMPLE CONFIG JSON:
-
 {
-
   "allowed": {
-
     "blocks": [
-
                 // Lets the player ability to fully modify iron bars
-
 		{"id": "iron_bars"},
-
                 // Lets the player ability to modify properties of bamboo ("leaves" and "age", but not "stage")
-
 		{"id": "bamboo", "properties": ["leaves", "age"]}  
-
 	],
-
     "properties": [],
     "tags": [   // Every block in the specified tags can be modified (oak stairs, brick walls, etc...)
 		{"id":"stairs"}, 
@@ -86,4 +78,5 @@ EXAMPLE CONFIG JSON:
                 // If whitelist is True, we won't be able to modify blocks that are not specified in the config
   "whitelist": true
 }
+
 `
