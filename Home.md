@@ -1,6 +1,6 @@
 # How exactly do I use it on my server?
 If you are in Creative Mode, this modification does not affect you in any way. Debug Stick works as intended.
-
+`aboba`
 Usually in Survival Mode you can't use Debug Stick, but with this mod installed this restriction is gone.
 
 ***
