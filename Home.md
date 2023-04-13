@@ -41,6 +41,8 @@ Let's go through all parameters you can customize:
 * **Blocks**
 > A list of Blocks that are allowed/forbidden to be modified. You can put here exact blocks you want your players to be (or not to be) able to modify. Works almost same as Tags, but the setting of specified blocks are more important than settings of Tags.
 
+***
+
 EXAMPLE CONFIG JSON:
 {
   "allowed": {
