@@ -45,7 +45,6 @@ Let's go through all parameters you can customize:
 EXAMPLE CONFIG JSON:
 
 {
-
   "allowed": {
     "blocks": [
                 // Lets the player ability to fully modify iron bars
