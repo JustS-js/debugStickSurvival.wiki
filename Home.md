@@ -47,9 +47,9 @@ EXAMPLE CONFIG JSON:
 {
   "allowed": {
     "blocks": [
-                // Lets the player ability to fully modify iron bars
+                // Gives player ability to modify iron bars (no property specified, other rules may apply)
 		{"id": "iron_bars"},
-                // Lets the player ability to modify properties of bamboo ("leaves" and "age", but not "stage")
+                // Gives player ability to modify properties of bamboo ("leaves" and "age", but not "stage")
 		{"id": "bamboo", "properties": ["leaves", "age"]}  
 	],
     "properties": [],
