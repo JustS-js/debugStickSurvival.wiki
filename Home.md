@@ -1,6 +1,5 @@
 # How exactly do I use it on my server?
 If you are in Creative Mode, this modification does not affect you in any way. Debug Stick works as intended.
-`aboba`
 Usually in Survival Mode you can't use Debug Stick, but with this mod installed this restriction is gone.
 
 ***
@@ -42,7 +41,7 @@ Let's go through all parameters you can customize:
 > A list of Blocks that are allowed/forbidden to be modified. You can put here exact blocks you want your players to be (or not to be) able to modify. Works almost same as Tags, but the setting of specified blocks are more important than settings of Tags.
 
 ***
-``
+`
 EXAMPLE CONFIG JSON:
 {
   "allowed": {
@@ -78,4 +77,4 @@ EXAMPLE CONFIG JSON:
                 // If whitelist is True, we won't be able to modify blocks that are not specified in the config
   "whitelist": true
 }
-``
+`
