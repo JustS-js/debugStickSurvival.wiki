@@ -13,7 +13,7 @@ To obtain Debug Stick you need to craft it with 1x Stick and 1x Chorus Fruit:
 # How to use Debug Stick?
 Debug Stick has two modes: "Selecting" and "Modifying".
 To _Modify_ the property of chosen block, press [Use] (Right Mouse Button) with Debug Stick in hand on that block.
-To _Select_ another property for modifying, press [Sneak] + [Use] (Shift + Right Mouse Button) with Debug Stick in hand on chosen block.
+To _Select_ another property for modifying, press [Attack] (Left Mouse Button) with Debug Stick in hand on chosen block.
 
 ***
 
@@ -22,13 +22,6 @@ Debug Stick has a few setting that you can customize in config file.
 To do that, got to _../config/SDS.json_ and open that file.
 
 Let's go through all parameters you can customize:
-* **Messages**
-> There are 3 messages that the player can see while using debug Stick
-> > "nomodify" - What player sees when trying to modify a block that is forbidden to be modified (or could not be modified in the first place)
-
-> > "select" - What player sees when selecting new property
-
-> > "change" - What player sees when modifying chosen property
 * **Whitelist**
 > If you did not specify any behavior for a block, the decision to modify it or not will be determined by "whitelist" variable. If it is set to **True**, then any unspecified block will not be able to be modified.
 * **Allowed** | **Forbidden**
@@ -67,12 +60,6 @@ EXAMPLE CONFIG JSON:
                 // unless explicitly saying for some blocks or tags to do that.
     "properties": ["waterlogged"],
     "tags": []
-  },
-  "messages": {
-                // First "%s" stands for Property Name. Second "%s" stands for its value at the given moment
-    "select": "Property «%s» was selected (%s).",
-    "change": "Property «%s» was modified (%s).",
-    "nomodify": "This block is not modifiable."
   },
                 // If the block is not specified in the config, Whitelist decides if we should be able to modify it or not
                 // If whitelist is True, we won't be able to modify blocks that are not specified in the config
