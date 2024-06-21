@@ -12,7 +12,9 @@ To obtain Debug Stick you need to craft it with 1x Stick and 1x Chorus Fruit:
 
 # How to use Debug Stick?
 Debug Stick has two modes: "Selecting" and "Modifying".
+
 To _Modify_ the property of chosen block, press [Use] (Right Mouse Button) with Debug Stick in hand on that block.
+
 To _Select_ another property for modifying, press [Attack] (Left Mouse Button) with Debug Stick in hand on chosen block.
 
 ***
