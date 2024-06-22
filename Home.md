@@ -45,22 +45,38 @@ EXAMPLE CONFIG JSON:
                 // Gives player ability to modify iron bars (no property specified, other rules may apply)
 		{"id": "iron_bars"},
                 // Gives player ability to modify properties of bamboo ("leaves" and "age", but not "stage")
-		{"id": "bamboo", "properties": ["leaves", "age"]}  
+                // for "leaves" only "none" and "large" are possible, but not "medium"
+                // for "age" every value is possible
+		{
+                     "id": "bamboo", 
+                     "properties": {
+                         "leaves": ["none", "large"], 
+                         "age": ["all"]
+                     }
+                }  
 	],
-    "properties": [],
+    "properties": {},
     "tags": [   // Every block in the specified tags can be modified (oak stairs, brick walls, etc...)
 		{"id":"stairs"}, 
 		{"id":"walls"}, 
                 // You can specify the source id of block/tags, if it is not from vanilla minecraft. Just type "<mod id>:<block/tag id>"
 		{"id":"c:glass_panes"},
-		{"id":"fences"}
+		{"id":"fences"},
+                {
+                     "id":"slabs",
+                     "properties": {
+                         "type": ["top", "bottom"]
+                     }
+                }
 	]
   },
   "forbidden": {
     "blocks": [],
                 // By adding "waterlogged" property to forbidden, we **Forbid** debug stick to change this property for every block,
                 // unless explicitly saying for some blocks or tags to do that.
-    "properties": ["waterlogged"],
+    "properties": {
+        "waterlogged": ["all"]
+    },
     "tags": []
   },
                 // If the block is not specified in the config, Whitelist decides if we should be able to modify it or not
