@@ -16,7 +16,7 @@ Debug Stick has two modes: "Selecting" and "Modifying".
 To _Modify_ the property of chosen block, press [Use] (Right Mouse Button) with Debug Stick in hand on that block.
 
 To _Select_ another property for modifying, press [Attack] (Left Mouse Button) with Debug Stick in hand on chosen block.
-
+> In versions before 1.2.0 (MC 1.20.5), _Select_ functionality was invoked by pressing [Use + Sneak] (RMB + Shift)
 ***
 
 # How to customize abilities of Debug Stick?
